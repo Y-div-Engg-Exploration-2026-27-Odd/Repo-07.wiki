@@ -68,3 +68,6 @@ The following table explains the scores assigned to each design by comparing Des
 | 4 | Portability | 0 | Similar to Design 3 because both designs have a supporting base, maze structure, and electronic components that make them moderately bulky. |
 | 4 | Use of standard | -8 | Less favourable in standardisation because the box support and servo-linkage arrangement require a more customised mechanical assembly. |
 | 4 | Cost | -6 | The servo motor, Arduino, supporting frame, and associated wiring increase the overall construction cost compared with Design 3. |
+
+**SELECTED DESIGN**
+<img width="1600" height="1198" alt="design 2" src="https://github.com/user-attachments/assets/b42e33bc-d3c1-4196-88fd-dad99378f187" />
