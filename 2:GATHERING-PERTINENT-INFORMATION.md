@@ -1,4 +1,4 @@
-
+![alt](url)
 # TEAM 07 — GAME ZONE PROJECT
 ## Components, Mechanisms, Working Principles and References
 
@@ -26,3 +26,12 @@
 - Verify the exact voltage, current rating, pin connections, and compatibility of each component before assembly.
 - The estimated project budget is ₹4,000–₹5,500.
 - Use an appropriate regulated power supply and follow electrical safety precautions.
+
+
+| Sl. No. | Component / Mechanism | Working Principle / Details | Image | Reference Link |
+|---:|---|---|---|---|
+| 1 | Arduino Microcontroller | Processes input signals and controls connected electronic components. | ![Arduino Uno](images/arduino-uno.jpg) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Arduino_UNO) |
+| 2 | Bluetooth Module | Enables wireless communication between compatible devices. | ![Bluetooth module](images/bluetooth-module.jpg) | [Wikimedia photograph](https://commons.wikimedia.org/wiki/File:Arduino_UNO_%2B_HC-SR04_%2B_HC_05_%2B_breadboard_-_side_view_02.jpg) |
+| 3 | Push Buttons and LEDs | Buttons provide inputs, while LEDs indicate the operating status. | ![Buttons and LEDs](images/buttons-leds.jpg) | [Arduino projects](https://commons.wikimedia.org/wiki/Category:Arduino_projects) |
+| 4 | LCD Display | Displays token numbers, game scores, and session time. | ![LCD display](images/lcd-display.jpg) | [Arduino Documentation](https://docs.arduino.cc/) |
+
