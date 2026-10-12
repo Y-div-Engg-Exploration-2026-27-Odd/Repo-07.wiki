@@ -27,8 +27,6 @@
 - The estimated project budget is ₹4,000–₹5,500.
 - Use an appropriate regulated power supply and follow electrical safety precautions. 
 
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/c17b2468-392b-4ba7-9ac4-f356a8993871" />
-
 
 
 
