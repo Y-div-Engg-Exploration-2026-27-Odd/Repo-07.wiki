@@ -1,4 +1,4 @@
-![alt](url)
+### ![alt](url)
 # TEAM 07 — GAME ZONE PROJECT
 ## Components, Mechanisms, Working Principles and References
 
@@ -25,7 +25,10 @@
 - Images are illustrative references. If an image does not load, replace its URL with a verified image URL or an image stored in the repository.
 - Verify the exact voltage, current rating, pin connections, and compatibility of each component before assembly.
 - The estimated project budget is ₹4,000–₹5,500.
-- Use an appropriate regulated power supply and follow electrical safety precautions.
+- Use an appropriate regulated power supply and follow electrical safety precautions. 
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/c17b2468-392b-4ba7-9ac4-f356a8993871" />
+
 
 
 
