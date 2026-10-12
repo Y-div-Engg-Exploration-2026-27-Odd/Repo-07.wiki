@@ -1,4 +1,4 @@
-
+<img width="1536" height="1024" alt="morpho chart" src="https://github.com/user-attachments/assets/09e44896-444c-4103-8147-462daf4cf9d9" />
 # Establishing Functions
 
 The following table shows the functions from the user's perspective and the corresponding functions from the designer's perspective.
