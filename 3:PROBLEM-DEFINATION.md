@@ -102,3 +102,9 @@ The design must satisfy the user requirements while remaining within the availab
 ### PROBLEM DEFINITION VERSION 1.3
 
 The final functional definition is to develop a compact gaming station that supports game control, time measurement, information display, device connectivity, charging, stable construction, organised wiring, and safe power management within the specified project constraints.
+
+
+| **PROBLEM DEFINITION** |
+|:---:|
+| In gaming centers, tokens and time slots are managed manually by staff. This can cause billing problems during rush periods, long waiting queues, and booking clashes. Therefore, we propose to develop a simple and user-friendly **Game Zone** that provides entertainment for different age groups. The main objectives are to provide different indoor games, maintain a clean and safe environment, and make the games easy to use. The total budget should be around ₹4,000–₹5,500. The materials involved include MDF/wood boards, PVC pipes, plastic parts, LED lights, switches, sensors, wires, and basic electronic components. The system can use 5V/12V DC connections, a wireless control system, and a rechargeable battery backup. It can also connect to computers or other devices to display game information, scores, time, and system status. |
+
