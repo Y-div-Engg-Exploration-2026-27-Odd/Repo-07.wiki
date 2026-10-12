@@ -19,5 +19,6 @@ The following table shows the functions from the user's perspective and the corr
 | 12 | Use the game comfortably | Keep the maze around 2 × 2 feet |
 | 13 | Play for a reasonable amount of time | Reduce power consumption |
 
-MORPHOLOGICAL CHART
+
+**MORPHOLOGICAL CHART**
 ![alt](url)<img width="1536" height="1024" alt="morpho chart" src="https://github.com/user-attachments/assets/09e44896-444c-4103-8147-462daf4cf9d9" />
