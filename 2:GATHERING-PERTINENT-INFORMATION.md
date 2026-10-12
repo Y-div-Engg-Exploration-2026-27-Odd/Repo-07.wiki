@@ -1,40 +1,28 @@
 
-# Research and Reference Sources
-## Team Number - 07: Game Zone Project
+# TEAM 07 — GAME ZONE PROJECT
+## Components, Mechanisms, Working Principles and References
 
-The following table lists relevant sources researched for the Game Zone project, including booking management, queue management, electronics, wireless connectivity, power supply, and safety.
-
-| Sr. No. | Source / Organization | Information Collected | Relevance to Our Game Zone Project | Reference Link |
+| Sl. No. | Component / Mechanism | Working Principle / Details | Image | Reference Link |
 |---:|---|---|---|---|
-| 1 | Zoho Bookings | Time-slot scheduling, booking availability, and scheduling management. | Helps us understand how to organize gaming sessions and reduce booking clashes. | [Zoho Bookings](https://www.zoho.com/bookings/) |
-| 2 | SamayQ | Queue management, tokens, waiting lists, and booking workflows. | Provides ideas for reducing queues and improving token management during rush periods. | [SamayQ](https://www.samayq.in/) |
-| 3 | SWIQ | Booking, check-in, and service-management workflows. | Provides reference ideas for reducing manual administration and organizing user sessions. | [SWIQ](https://www.swiq.services/) |
-| 4 | Arduino Documentation | Microcontrollers, digital inputs and outputs, sensors, buttons, and LEDs. | Helps us develop electronic controls and status indicators for the prototype. | [Arduino Documentation](https://docs.arduino.cc/learn/) |
-| 5 | Arduino Tutorials | Practical examples for building and programming electronic prototypes. | Helps us learn how to connect and program switches, sensors, and display components. | [Arduino Tutorials](https://docs.arduino.cc/tutorials/) |
-| 6 | Bluetooth SIG | Bluetooth wireless communication and Bluetooth Low Energy technology. | Helps us explore wireless control and communication with compatible devices. | [Bluetooth Technology](https://www.bluetooth.com/learn-about-bluetooth/tech-overview/) |
-| 7 | USB Implementers Forum | USB standards, data connectivity, and power delivery. | Helps us understand USB connections and charging requirements for compatible devices. | [USB Power Delivery](https://www.usb.org/usb-charger-pd) |
-| 8 | Arduino Support | Power supply options and voltage requirements for Arduino boards. | Helps us select a suitable power source and avoid damaging electronic components. | [Power Supply Guide](https://support.arduino.cc/hc/en-us/articles/360018922259-What-power-supply-can-I-use-with-my-Arduino-board) |
-| 9 | Central Electricity Authority (India) | Electrical safety information and safety guidance. | Helps us follow safe practices while assembling and testing the prototype. | [CEA Safety Resources](https://cea.nic.in/safety-lineman/?lang=en) |
-| 10 | National Institute of Standards and Technology (NIST) | Bluetooth security recommendations and wireless security concepts. | Helps us understand security considerations when using wireless communication. | [NIST Bluetooth Security Guide](https://www.nist.gov/publications/guide-bluetooth-security-2) |
+| 1 | Microcontroller (Arduino) | Acts as the main control unit. Reads inputs from buttons and sensors, processes commands, and controls LEDs or displays according to the program. | ![Arduino board](https://docs.arduino.cc/static/2e3b9b4ebc86b2f78ef4e6f3e4fcd3dd/29114/ABX00087-front.png) | [Arduino Documentation](https://docs.arduino.cc/) |
+| 2 | Push Buttons / Control Switches | Provide manual inputs to start or stop a game, select an option, or control a function. The microcontroller reads the button state. | ![Push button](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Pushbutton.jpg/320px-Pushbutton.jpg) | [Arduino Digital Input/Output](https://docs.arduino.cc/learn/microcontrollers/digital-pins/) |
+| 3 | LED Indicators | LEDs convert electrical energy into light. Different colours can indicate power, availability, game status, or errors. | ![LED components](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/LEDs.jpg/320px-LEDs.jpg) | [Arduino Built-in LED Tutorial](https://docs.arduino.cc/built-in-examples/basics/Blink/) |
+| 4 | LCD Display Module | Displays information such as game status, score, remaining time, or token number. A compatible controller sends data to the display. | ![LCD module](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/HD44780_LCD.jpg/320px-HD44780_LCD.jpg) | [Arduino LCD Tutorial](https://docs.arduino.cc/learn/electronics/lcd-displays/) |
+| 5 | IR Proximity Sensor | Detects an object using infrared light reflection. Depending on the sensor, its output can trigger an action or provide an input to the controller. | ![IR sensor](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Infrared_sensor_module.jpg/320px-Infrared_sensor_module.jpg) | [Arduino Documentation](https://docs.arduino.cc/) |
+| 6 | Bluetooth Module | Provides short-range wireless communication between compatible devices. It can be used for wireless control or exchanging simple commands. | ![Bluetooth module](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/HC-05_Bluetooth_Module.jpg/320px-HC-05_Bluetooth_Module.jpg) | [Bluetooth Technology Overview](https://www.bluetooth.com/learn-about-bluetooth/tech-overview/) |
+| 7 | USB Port / Charging Module | Provides a connection for compatible USB devices. Charging requires a suitable power source and appropriate voltage and current regulation. | ![USB connector](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/USB_Type-A_Plug.jpg/320px-USB_Type-A_Plug.jpg) | [USB Implementers Forum](https://www.usb.org/) |
+| 8 | DC Power Supply | Supplies electrical energy at the required voltage. The supply must provide sufficient current for the controller, sensors, LEDs, and other connected components. | ![DC power supply](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/12V_DC_power_supply.jpg/320px-12V_DC_power_supply.jpg) | [Arduino Power Supply Guide](https://support.arduino.cc/hc/en-us/articles/360018922259-What-power-supply-can-I-use-with-my-Arduino-board) |
+| 9 | Rechargeable Battery Backup | Stores energy and supplies power when the main supply is unavailable. A compatible charging and protection circuit is required. | ![Rechargeable battery](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Lithium-ion-battery.jpg/320px-Lithium-ion-battery.jpg) | [Battery Safety Information](https://www.cpsc.gov/Safety-Education/Safety-Guides/Batteries) |
+| 10 | MDF / Wooden Structure | Provides the frame and mounting surface for the components. It supports the display, switches, electronics, and other parts of the prototype. | ![MDF board](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/MDF_board.jpg/320px-MDF_board.jpg) | [MDF Overview](https://en.wikipedia.org/wiki/Medium-density_fibreboard) |
+| 11 | Token and Time Management System | Tracks token numbers and gaming-session duration. A controller or software can record the current session and indicate when the time expires. | ![Queue management system](https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Queue_management_system.jpg/320px-Queue_management_system.jpg) | [Zoho Bookings](https://www.zoho.com/bookings/) |
+| 12 | Connecting Wires and Connectors | Carry electrical power and signals between the controller, sensors, display, switches, and other modules. Correct wiring and ratings are essential. | ![Connecting wires](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Jumper_wires.jpg/320px-Jumper_wires.jpg) | [Arduino Learning Resources](https://docs.arduino.cc/learn/) |
 
 ---
 
-## Summary of Research
+## Notes
 
-Based on these references, the Game Zone prototype can be developed by considering the following areas:
-
-1. **Booking and Token Management:** Organize gaming sessions, manage tokens, and reduce booking conflicts.
-2. **Electronic Control:** Use a suitable microcontroller, switches, sensors, and LEDs to control and monitor the system.
-3. **Display and Connectivity:** Display relevant information such as session time, scores, and system status.
-4. **Wireless Communication:** Explore Bluetooth or another suitable wireless technology if required.
-5. **Power Supply:** Select a suitable low-voltage power source according to the ratings of the components.
-6. **Safety:** Ensure safe wiring, suitable electrical protection, and secure assembly.
-7. **Budget and Size:** Select components and materials that fit the estimated budget of ₹4,000–₹5,500 and the proposed dimensions.
-
-## Conclusion
-
-These sources provide background information and technical guidance for planning the Game Zone project. They help us understand existing booking systems, electronic control methods, communication technologies, and safety practices.
-
-The final design and component selection will depend on the actual requirements, available materials, testing results, and project budget.
-
-*Note: These are reference sources for research. The listed features are not necessarily implemented in our prototype. The source links should be checked for current documentation and availability before final submission.*
+- The components listed are possible options for the Game Zone prototype; the final selection depends on the design and budget.
+- Images are illustrative references. If an image does not load, replace its URL with a verified image URL or an image stored in the repository.
+- Verify the exact voltage, current rating, pin connections, and compatibility of each component before assembly.
+- The estimated project budget is ₹4,000–₹5,500.
+- Use an appropriate regulated power supply and follow electrical safety precautions.
