@@ -29,3 +29,15 @@ The following table shows the functions from the user's perspective and the corr
 
 **CONCEPT DESIGN**
 <img width="1691" height="295" alt="concept designe" src="https://github.com/user-attachments/assets/8e7ddbfd-a606-4cef-b3bc-0e591427a312" />
+
+**DESIGN 1**
+<img width="720" height="962" alt="design 1" src="https://github.com/user-attachments/assets/0f0657bb-6ba9-4c82-9895-bfa000e55ac5" />
+
+**DESIGN 2**
+<img width="1600" height="1198" alt="design 2" src="https://github.com/user-attachments/assets/a8ac3939-9d9f-46f0-b345-5830dafccae3" />
+
+**DESIGN 3**
+<img width="1280" height="1006" alt="design 3" src="https://github.com/user-attachments/assets/a433f618-3c7a-413d-9a89-13fabe214a83" />
+
+**DESIGN 4**
+<img width="1280" height="942" alt="design 4" src="https://github.com/user-attachments/assets/37ce8eb4-ec5b-4a06-949c-21266a783cab" />
