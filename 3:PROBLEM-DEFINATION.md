@@ -1,19 +1,84 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>Team Number 07 – Game Zone Project</span></h1><h2><span>1. Problem Definition</span></h2><p><span>In gaming centers, tokens and time slots have to be managed manually by staff. This results in billing problems during rush periods, long waiting queues, and booking clashes.</span></p><p><span>Therefore, we propose to develop a simple and user-friendly </span><strong><span>Game Zone</span></strong><span> that provides entertainment for different age groups. The main objectives are to provide different indoor games, maintain a clean and safe environment, and make the games easy to use.</span></p><p><span>The total project budget should be around ₹4,000–₹5,500. The materials involved include MDF/wood boards, PVC pipes, plastic parts, LED lights, switches, sensors, wires, and basic electronic components. The system can use 5V/12V DC connections, a wireless controlling system, and a rechargeable battery backup. It can also connect to computers or other devices to display game information, scores, time, and system status.</span></p><h2><span>2. Requirements Analysis</span></h2>
-Questions | Answers | Objective | Function | Constraint
--- | -- | -- | -- | --
-What is the main purpose of the Game Zone project? | To create a compact gaming station that provides entertainment and basic connectivity. | Yes | No | No
-Who are the main users of the Game Zone? | Students and young users who need a simple and convenient gaming or entertainment setup. | Yes | No | No
-How will the Game Zone connect to electronic devices? | It can use USB and other suitable wired or wireless connections to communicate with devices. | No | Yes | No
-Can the Game Zone be charged as a device? | Yes, it can include charging ports such as USB ports for compatible devices. | No | Yes | No
-Can the Game Zone display information on a computer? | Yes, connected devices can send or show suitable information through a computer connection. | No | Yes | No
-What is the expected budget for the project? | The estimated project budget is around ₹4,000–₹5,500. | No | No | Yes
-How will the Game Zone be powered? | It can use a suitable USB power supply or a safe low-voltage power source, such as 5V/12V DC. | No | No | Yes
-What is the main limitation of the Game Zone prototype? | The prototype may have limited features because of budget, available components, time, and size. | Yes | No | No
-What should be the approximate size of the Game Zone? | The proposed size is about 2 ft × 2 ft, with an estimated weight of 2–3 kg. | No | No | Yes
-What should the Game Zone provide to the user? | A comfortable place for gaming, device connection, charging, and viewing basic information. | Yes | No | No
 
-<h2><span>3. Project Objectives</span></h2><ul><li><p><span>Provide entertainment through indoor games for different age groups.</span></p></li><li><p><span>Create a simple, compact, and user-friendly gaming station.</span></p></li><li><p><span>Maintain a clean and safe environment.</span></p></li><li><p><span>Make games easy to operate.</span></p></li><li><p><span>Provide a convenient gaming experience for students and young users.</span></p></li></ul><h2><span>4. Functions of the Game Zone</span></h2><ul><li><p><span>Connect with electronic devices through suitable USB, wired, or wireless connections.</span></p></li><li><p><span>Provide charging facilities for compatible devices.</span></p></li><li><p><span>Display game information, scores, time, and system status on a connected device.</span></p></li><li><p><span>Support a suitable low-voltage power supply.</span></p></li><li><p><span>Provide a convenient interface for gaming and entertainment.</span></p></li></ul><h2><span>5. Project Constraints</span></h2><ul><li><p><strong><span>Budget:</span></strong><span> ₹4,000–₹5,500.</span></p></li><li><p><strong><span>Power supply:</span></strong><span> Suitable low-voltage DC power, such as 5V or 12V, depending on the component.</span></p></li><li><p><strong><span>Size:</span></strong><span> Approximately 2 ft × 2 ft.</span></p></li><li><p><strong><span>Weight:</span></strong><span> Approximately 2–3 kg.</span></p></li><li><p><strong><span>Available resources:</span></strong><span> Limited by the availability of materials and electronic components.</span></p></li><li><p><strong><span>Development time:</span></strong><span> The prototype features may be limited by the time available.</span></p></li><li><p><strong><span>Technical limitations:</span></strong><span> Connectivity and display features depend on the selected components and their compatibility.</span></p></li></ul><h2><span>6. Materials Required</span></h2><ul><li><p><span>MDF or wooden boards</span></p></li><li><p><span>PVC pipes and plastic parts</span></p></li><li><p><span>LED lights</span></p></li><li><p><span>Switches and sensors</span></p></li><li><p><span>Connecting wires</span></p></li><li><p><span>Basic electronic components</span></p></li><li><p><span>Suitable USB or DC power supply</span></p></li><li><p><span>Rechargeable battery backup, if required</span></p></li></ul><h2><span>7. Conclusion</span></h2><p><span>The proposed Game Zone aims to provide a compact, affordable, and user-friendly gaming station. It combines basic electronic functions, device connectivity, charging facilities, and information display within the available budget and physical constraints.</span></p></body></html><!--EndFragment-->
-</body>
-</html>
+# TEAM NUMBER - 07
+# Game Zone Project
+
+## 1. Problem Definition
+
+In gaming centers, tokens and time slots have to be managed manually by staff. This results in billing problems during rush periods, long waiting queues, and booking clashes.
+
+Therefore, we propose to develop a simple and user-friendly **Game Zone** that provides entertainment for different age groups.
+
+The main objectives are to provide different indoor games, maintain a clean and safe environment, and make the games easy to use.
+
+- **Estimated Budget:** ₹4,000–₹5,500
+- **Materials Required:** MDF/wood boards, PVC pipes, plastic parts, LED lights, switches, sensors, wires, and basic electronic components.
+- **Power Supply:** 5V/12V DC connections.
+- **Control System:** Wireless controlling system.
+- **Backup:** Rechargeable battery backup.
+- **Connectivity:** Connection to computers or other devices to display game information, scores, time, and system status.
+
+---
+
+## 2. Objectives, Functions, and Constraints
+
+| No. | Questions | Answers | Objective | Function | Constraint |
+|---:|---|---|:---:|:---:|:---:|
+| 1 | What is the main purpose of the Game Zone project? | To create a compact gaming station that provides entertainment and basic connectivity. | Yes |  |  |
+| 2 | Who are the main users of the Game Zone? | Students and young users who need a simple and convenient gaming or entertainment setup. | Yes |  |  |
+| 3 | How will the Game Zone connect to electronic devices? | It can use USB and other suitable wired or wireless connections to communicate with devices. |  | Yes |  |
+| 4 | Can the Game Zone be charged as a device? | Yes, it can include charging ports such as USB ports for compatible devices. |  | Yes |  |
+| 5 | Can the Game Zone display information on a computer? | Yes, connected devices can send or show suitable information through a computer connection. |  | Yes |  |
+| 6 | What is the expected budget for the project? | The project budget is approximately ₹4,000–₹5,500. |  |  | Yes |
+| 7 | How will the Game Zone be powered? | It can use a suitable USB power supply or a safe low-voltage power source. |  |  | Yes |
+| 8 | What is the main limitation of the Game Zone prototype? | The prototype may have limited features because of budget, available components, time, and size. | Yes |  |  |
+| 9 | What should be the approximate size of the Game Zone? | The proposed size is approximately 2 ft × 2 ft, with an estimated weight of 2–3 kg. |  |  | Yes |
+| 10 | What should the Game Zone provide to the user? | A comfortable place for gaming, device connection, charging, and viewing basic information. | Yes |  |  |
+
+---
+
+## 3. Project Objectives
+
+1. Provide an entertaining and user-friendly gaming experience.
+2. Make the system suitable for students and young users.
+3. Provide a compact and convenient gaming setup.
+4. Keep the prototype within the available budget.
+5. Ensure safe operation and convenient use.
+
+## 4. Main Functions
+
+1. Connect with compatible electronic devices.
+2. Provide USB charging for compatible devices.
+3. Display basic game information, scores, time, and system status.
+4. Support wireless control where suitable.
+5. Provide power through a suitable low-voltage supply.
+
+## 5. Project Constraints
+
+1. **Budget:** The estimated budget is ₹4,000–₹5,500.
+2. **Power:** The system should use suitable 5V/12V DC connections or another appropriate safe low-voltage supply.
+3. **Size:** The proposed dimensions are approximately 2 ft × 2 ft.
+4. **Weight:** The estimated target weight is 2–3 kg.
+5. **Component Availability:** The design depends on available materials and electronic components.
+6. **Time:** Development time may limit the number of features implemented.
+7. **Safety:** Electrical connections and structural components must be safe for users.
+
+---
+
+## 6. Materials Required
+
+- MDF or wooden boards
+- PVC pipes
+- Plastic components
+- LED lights
+- Switches and sensors
+- Connecting wires
+- Basic electronic components
+- USB ports and connectors
+- Suitable low-voltage power supply
+- Rechargeable battery backup, if required
+
+---
+
+## 7. Conclusion
+
+The Game Zone project aims to provide a compact, affordable, and user-friendly gaming setup. It combines basic gaming functions, electronic connectivity, charging facilities, and information display. The design must balance usability, safety, available materials, size, and the estimated budget.
