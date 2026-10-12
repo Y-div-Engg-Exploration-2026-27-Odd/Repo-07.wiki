@@ -20,5 +20,12 @@ The following table shows the functions from the user's perspective and the corr
 | 13 | Play for a reasonable amount of time | Reduce power consumption |
 
 
+**FUNCTION TREE**
+<img width="1692" height="532" alt="function tree" src="https://github.com/user-attachments/assets/df0bedec-2200-4fcc-8f83-61cda40e216a" />
+
+
 **MORPHOLOGICAL CHART**
 ![alt](url)<img width="1536" height="1024" alt="morpho chart" src="https://github.com/user-attachments/assets/09e44896-444c-4103-8147-462daf4cf9d9" />
+
+**CONCEPT DESIGN**
+<img width="1691" height="295" alt="concept designe" src="https://github.com/user-attachments/assets/8e7ddbfd-a606-4cef-b3bc-0e591427a312" />
