@@ -101,7 +101,7 @@ The design must satisfy the user requirements while remaining within the availab
 
 ### PROBLEM DEFINITION VERSION 1.3
 
-The final functional definition is to develop a compact gaming station that supports game control, time measurement, information display, device connectivity, charging, stable construction, organised wiring, and safe power management within the specified project constraints.
+The final functional definition is to develop a compact gaming station that supports game control, time measurement, information display, device connectivity, stable construction, organised wiring, and safe power management within the specified project constraints.
 
 
 | **PROBLEM DEFINITION** |
