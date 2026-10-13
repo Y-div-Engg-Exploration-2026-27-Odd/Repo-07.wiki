@@ -22,7 +22,6 @@
 ## Notes
 
 - The components listed are possible options for the Game Zone prototype; the final selection depends on the design and budget.
-- Images are illustrative references. If an image does not load, replace its URL with a verified image URL or an image stored in the repository.
 - Verify the exact voltage, current rating, pin connections, and compatibility of each component before assembly.
 - The estimated project budget is ₹4,000–₹5,500.
 - Use an appropriate regulated power supply and follow electrical safety precautions. 
