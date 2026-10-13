@@ -59,8 +59,7 @@ The Game Zone project aims to develop a compact and user-friendly gaming station
 | 10 | Compact design | Keep the system within the planned size and weight. |
 
 ### PROBLEM DEFINITION VERSION 1.1
-
-Based on the initial questions, survey, and client objectives, the project is defined as a compact, affordable, and user-friendly gaming station that provides entertainment, basic connectivity, charging, and gaming information.
+Design and develop a portable Mechatronic GameZone prototype that provides an engaging and user-friendly reaction game for one or two players.
 
 ## 3.4 IDENTIFY CONSTRAINTS
 
@@ -78,8 +77,7 @@ Based on the initial questions, survey, and client objectives, the project is de
 | 10 | Maintenance | Components and wiring should remain accessible for inspection and repair. |
 
 ### PROBLEM DEFINITION VERSION 1.2
-
-The design must satisfy the user requirements while remaining within the available budget, planned dimensions, weight target, construction time, component availability, and electrical safety requirements.
+The system uses sensors to detect player actions and actuators to operate game targets or indicators. It calculates and displays scores, and provide clear visual or sound feedback when a target is hit, a turn ends, or a player wins. The prototype  rejects invalid inputs when the game is inactive.
 
 ## 3.5 ESTABLISH FUNCTIONS
 
@@ -100,11 +98,10 @@ The design must satisfy the user requirements while remaining within the availab
 | 13 | Support maintenance | Keep important components accessible for inspection and repair. |
 
 ### PROBLEM DEFINITION VERSION 1.3
-
-The final functional definition is to develop a compact gaming station that supports game control, time measurement, information display, device connectivity, stable construction, organised wiring, and safe power management within the specified project constraints.
+It fits within a volume of 4 cubic feet, support at least two game rounds per minute, operate continuously for at least 3 hours, and costs Rs. 4,000 to 5500 to build. It uses safe, low-voltage components and is easy to set up and operate.
 
 
 | **PROBLEM DEFINITION** |
 |:---:|
-|Design and develop a portable Mechatronic GameZone prototype that provides an engaging and user-friendly reaction game for one or two players. The system should use sensors to detect player actions and actuators to operate game targets or indicators. It must calculate and display scores, and provide clear visual or sound feedback when a target is hit, a turn ends, or a player wins. The prototype should reject invalid inputs when the game is inactive, fit within a volume of 5 cubic feet, support at least two game rounds per minute, operate continuously for at least 3 hours, and cost no more than Rs. 4,000 to build. It should use safe, low-voltage components and be easy to set up and operate. |
+|Design and develop a portable Mechatronic GameZone prototype that provides an engaging and user-friendly reaction game for one or two players. The system should use sensors to detect player actions and actuators to operate game targets or indicators. It must calculate and display scores, and provide clear visual or sound feedback when a target is hit, a turn ends, or a player wins. The prototype should reject invalid inputs when the game is inactive, fit within a volume of 4 cubic feet, support at least two game rounds per minute, operate continuously for at least 3 hours, and cost no more than Rs. 4,000 to build. It should use safe, low-voltage components and be easy to set up and operate. |
 
