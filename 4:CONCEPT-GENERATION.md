@@ -21,14 +21,15 @@ The following table shows the functions from the user's perspective and the corr
 
 
 **FUNCTION TREE**
-<img width="1692" height="532" alt="function tree" src="https://github.com/user-attachments/assets/df0bedec-2200-4fcc-8f83-61cda40e216a" />
-
+<img width="1592" height="481" alt="function" src="https://github.com/user-attachments/assets/596b6334-20b0-48c0-9544-26330104bb3e" />
 
 **MORPHOLOGICAL CHART**
-![alt](url)<img width="1536" height="1024" alt="morpho chart" src="https://github.com/user-attachments/assets/09e44896-444c-4103-8147-462daf4cf9d9" />
+<img width="1700" height="522" alt="morpho" src="https://github.com/user-attachments/assets/0dd5a04d-74f8-4ce7-affd-610742a89857" />
+
 
 **CONCEPT DESIGN**
-<img width="1691" height="295" alt="concept designe" src="https://github.com/user-attachments/assets/8e7ddbfd-a606-4cef-b3bc-0e591427a312" />
+<img width="1680" height="157" alt="concept" src="https://github.com/user-attachments/assets/166e1c56-54d4-4d2f-aaea-d0aa8cf16a36" />
+
 
 **DESIGN 1**
 <img width="720" height="962" alt="design 1" src="https://github.com/user-attachments/assets/0f0657bb-6ba9-4c82-9895-bfa000e55ac5" />
