@@ -6,8 +6,8 @@ The following table shows the functions from the user's perspective and the corr
 | TEAM 5 | Functions from User Perspective | Functions from Designer Perspective |
 |--------|---------------------------------|------------------------------------|
 | 1 | Provide a compatible game zone | Provide joystick-based control |
-| 2 | It should be user friendly | Design a suitable maze path |
-| 3 | it should be semi-automatic | Add walls and obstacles |
+| 2 | It should be user friendly | Design a suitable path for the ball to move |
+| 3 | it should be semi-automatic | create holes or obstacles  |
 | 4 | It should provide game completion indication | Provide a clear finish point |
 | 5 |  | Make the controls simple and responsive |
 | 6 | | Use a visible and suitable game ball |
@@ -16,7 +16,7 @@ The following table shows the functions from the user's perspective and the corr
 | 9 || Add timer and/or score display |
 | 10 |  | Connect the system to a computer |
 | 11 |  | Provide a reset function |
-| 12 | | Keep the maze around 2 × 2 feet |
+| 12 | | Keep the maze around 1.5 × 1.5 feet |
 | 13 | | Reduce power consumption |
 
 
