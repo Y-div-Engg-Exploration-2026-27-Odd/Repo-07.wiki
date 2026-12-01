@@ -103,8 +103,6 @@ It fits within a volume of 4 cubic feet, support at least two game rounds per mi
 
 | **PROBLEM DEFINITION** |
 |:---:|
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;}br {mso-data-placement:same-cell;}--></style>
+
 |Design a portable Mechatronic GameZone prototype that provides user-friendly reaction game for one or two players. The system should use sensors to detect player actions and actuators to operate game targets or indicators. It must calculate and display scores, and provide clear visual or sound feedback when a target is hit, a turn ends, or a player wins. The prototype should fit within a dimensions of 1.5 x 1.5 x 1.5 feet, and cost no more than Rs. 4,000 to build. It should use safe, low-voltage components and be easy to set up and operate.|
 
