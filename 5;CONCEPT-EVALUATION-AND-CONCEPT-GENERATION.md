@@ -43,9 +43,9 @@ The following table explains the scores assigned to each design by comparing Des
 
 | Design No. | Objective | Score Allocated | Justification for the Score |
 |:---:|---|:---:|---|
-| 2 | Safety | +9 | Safer than Design 3 because the raised maze walls help contain the ball, while wireless operation keeps the controller separate from the board electronics. |
-| 2 | Ease of use | +7 | Easier to operate because wireless joystick commands provide convenient directional control. |
-| 2 | Portability | -7 | Less portable than Design 3 because the board, wireless receiver, joystick modules, breadboard, and wiring add bulk. |
+| 2 | Safety | +9 | Safer than Design 3 because the raised walls help contain the ball. |
+| 2 | Ease of use | +7 | Easier to operate because joystick commands provide convenient directional control. |
+| 2 | Portability | -7 | Less portable than Design 3 because the board, receiver, joystick modules, breadboard, and wiring add bulk. |
 | 2 | Use of standard | +8 | Uses readily available joystick modules, wireless components, a breadboard, and standard connecting wires. |
 | 2 | Cost | -6 | The wireless transmitter, receiver, multiple joystick modules, and additional wiring increase the cost compared with Design 3. |
 
