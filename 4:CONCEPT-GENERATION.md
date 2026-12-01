@@ -21,7 +21,8 @@ The following table shows the functions from the user's perspective and the corr
 
 
 **FUNCTION TREE**
-<img width="1592" height="481" alt="function" src="https://github.com/user-attachments/assets/596b6334-20b0-48c0-9544-26330104bb3e" />
+<img width="1247" height="527" alt="image" src="https://github.com/user-attachments/assets/957fc812-601e-4d29-9914-8031d99b56ea" />
+
 
 **MORPHOLOGICAL CHART**
 <img width="1687" height="515" alt="image" src="https://github.com/user-attachments/assets/2c76399c-d039-4965-b42b-0ca23d531eab" />
