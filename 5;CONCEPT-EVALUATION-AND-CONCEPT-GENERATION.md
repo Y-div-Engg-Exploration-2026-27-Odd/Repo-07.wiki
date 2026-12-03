@@ -17,12 +17,12 @@
 |:---|:---:|:---:|:---:|:---:|:---:|
 | Safety | 9 | - | + | Datum | + |
 | Ease of use | 7 | - | + | Datum | - |
-| Portability | 7 | + | - | Datum | 0 |
+| Portability | 7 | + | + | Datum | 0 |
 | Use of standard | 8 | + | + | Datum | - |
-| Cost | 6 | - | + | Datum | - |
-| **Score (+)** | | **15** | **24** | **0** | **9** |
-| **Score (-)** | | **-22** | **-13** | **0** | **-21** |
-| **Total** | | **-7** | **11** | **0** | **-12** |
+| Cost | 6 | - | - | Datum | - |
+| **Score (+)** | | **15** | **31** | **0** | **9** |
+| **Score (-)** | | **-22** | **-6** | **0** | **-21** |
+| **Total** | | **-7** | **25** | **0** | **-12** |
 
 
 # Justification for Scores Allocated to the Four Designs
@@ -45,7 +45,7 @@ The following table explains the scores assigned to each design by comparing Des
 |:---:|---|:---:|---|
 | 2 | Safety | +9 | Safer than Design 3 because the raised walls help contain the ball. |
 | 2 | Ease of use | +7 | Easier to operate because joystick commands provide convenient directional control. |
-| 2 | Portability | -7 | Less portable than Design 3 because the board, receiver, joystick modules, breadboard, and wiring add bulk. |
+| 2 | Portability | +7 | Less portable than Design 3 because the board, receiver, joystick modules, breadboard, and wiring add bulk. |
 | 2 | Use of standard | +8 | Uses readily available joystick modules, wireless components, a breadboard, and standard connecting wires. |
 | 2 | Cost | -6 | The wireless transmitter, receiver, multiple joystick modules, and additional wiring increase the cost compared with Design 3. |
 
