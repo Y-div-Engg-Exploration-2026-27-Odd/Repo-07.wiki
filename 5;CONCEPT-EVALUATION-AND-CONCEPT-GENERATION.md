@@ -69,6 +69,6 @@ The following table explains the scores assigned to each design by comparing Des
 | 4 | Use of standard | -8 | Less favourable in standardisation because the box support and servo-linkage arrangement require a more customised mechanical assembly. |
 | 4 | Cost | -6 | The servo motor, Arduino, supporting frame, and associated wiring increase the overall construction cost compared with Design 3. |
 
-**SELECTED DESIGN**
+**SELECTED DESIGN-2**
 <img width="1108" height="1420" alt="WhatsApp Image 2026-12-01 at 4 29 29 PM" src="https://github.com/user-attachments/assets/3cf85b0b-a882-4ca2-a904-597cf6aa20f0" />
 
